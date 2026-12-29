@@ -30,5 +30,5 @@ b.disabled=true;m.textContent='';
 fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
 if(!d.success)throw 0;
 f.innerHTML='<h3 tabindex="-1">You&#39;re in.</h3><p>The notes and new blog articles will come to your inbox.</p>';f.firstChild.focus()
-}).catch(function(){b.disabled=false;m.textContent='That did not go through. Please try again, or write to anita@szabocc.com.'})});
+}).catch(function(){b.disabled=false;m.textContent='Something went wrong. Please try again, or write to anita@szabocc.com.'})});
 </script><!--/nl--></div></div><footer><div class="wrap"><img src="assets/as-logo-white.png" alt="Anita Szabo"><div><a href="mailto:anita@szabocc.com">anita@szabocc.com</a> · <a href="https://www.linkedin.com/in/szaboanita/">LinkedIn</a> · <a href="privacy.html">Privacy Policy</a></div></div></footer></body></html>
