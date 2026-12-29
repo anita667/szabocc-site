@@ -247,3 +247,11 @@ nav.top{gap:20px}
 @media (min-width:861px){nav.top ul{gap:20px}nav.top ul a,nav.top .lang,.nav-cta{white-space:nowrap}}
 @media (max-width:1320px) and (min-width:861px){nav.top{gap:14px}nav.top ul{gap:13px;font-size:13px}.nav-cta{padding:10px 14px;font-size:13px}}
 @media (max-width:1060px) and (min-width:861px){nav.top{gap:10px}nav.top img{height:30px}nav.top ul{gap:8px;font-size:12px}nav.top .lang{font-size:12px}.nav-cta{padding:8px 9px;font-size:12px}}
+
+/* kérdés–válasz a főoldalon (2026-12-29) */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px;margin-top:48px}
+.faq>div{border-top:2px solid var(--ink);padding-top:20px}
+.faq h3{font-size:23px;line-height:1.3}
+.faq p{margin-top:12px;font-size:16px;color:var(--ink-2)}
+.faq a{color:var(--accent)}
+@media(max-width:860px){.faq{grid-template-columns:1fr;gap:28px;margin-top:32px}.faq h3{font-size:21px}}
